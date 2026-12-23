@@ -51,7 +51,7 @@ from auth.cookie_session import (
 # Page configuration
 st.set_page_config(
     page_title="Regumetrica",
-    page_icon="static/favicon.svg",  # monochrome "R" in near-black
+    page_icon="static/favicon.png",
     layout="wide",
     initial_sidebar_state="expanded",
 )
